@@ -43,24 +43,24 @@ return {
             }
 
             exports['fivem-appearance']:startPlayerCustomization(function(appearance)
-                TriggerServerEvent('0r-multicharacterv3:server:changeRoutingBucket', true)
+                TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', true)
             end, config)
         elseif GetResourceState('crm-appearance') == 'started' then
             TriggerEvent('crm-appearance:init-new-character', 'crm-male', function()
-                TriggerServerEvent('0r-multicharacterv3:server:changeRoutingBucket', true)
+                TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', true)
             end)
         elseif GetResourceState('bl_appearance') == 'started' then
             exports.bl_appearance:InitialCreation(function()
-                TriggerServerEvent('0r-multicharacterv3:server:changeRoutingBucket', true)
+                TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', true)
             end)
         elseif GetResourceState('qb-clothing') == 'started' then
             TriggerEvent('qb-clothes:client:CreateFirstCharacter')
         elseif GetResourceState('skinchanger') == 'started' then
             TriggerEvent('esx_skin:openSaveableMenu', function()
-                TriggerServerEvent('0r-multicharacterv3:server:changeRoutingBucket', true)
+                TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', true)
             end,
             function()
-                TriggerServerEvent('0r-multicharacterv3:server:changeRoutingBucket', true)
+                TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', true)
             end)
         elseif GetResourceState('qb-clothing') == 'started' then
             TriggerEvent('qb-clothes:client:CreateFirstCharacter')

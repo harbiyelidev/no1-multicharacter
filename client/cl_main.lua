@@ -43,6 +43,8 @@ RegisterNetEvent('no1-multicharacter:client:loadCharacter', function()
         TriggerEvent('QBCore:Client:OnPlayerLoaded')
         TriggerEvent(Config.ReviveEvent)
     end
+
+    TriggerServerEvent('no1-multicharacter:server:changeRoutingBucket', false)
 end)
 
 RegisterNetEvent('no1-multicharacter:client:firstLogin', function()
