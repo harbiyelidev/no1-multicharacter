@@ -1,5 +1,5 @@
 local Config <const> = require 'config.main'
-Scriptname = '0r-nailshop'
+Scriptname = 'no1-multicharacter'
 
 local debugStatus <const> = {
     ['success'] = '^2[SUCCESS]^0',
